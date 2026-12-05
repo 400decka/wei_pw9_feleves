@@ -2,7 +2,7 @@ from setuptools import find_packages, setup
 from glob import glob
 import os
 
-package_name = 'ros2_py_template'
+package_name = 'wei_pw9_feleves'
 
 setup(
     name=package_name,
@@ -16,14 +16,14 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='todo',
-    maintainer_email='todo@todo.com',
-    description='TODO: Package description',
+    maintainer='Weisz Martin',
+    maintainer_email='weiszmartin04@gmail.com',
+    description='ROS 2 based diesel vehicle diagnostic simulator that generates sensor telemetry, evaluates engine states, and visualizes status using color-coded 3D markers in RViz2.',
     license='GNU General Public License v3.0',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            # 'control_vehicle = ros2_py_template.control_vehicle:main',
+            # 'control_vehicle = wei_pw9_feleves.control_vehicle:main',
         ],
     },
 )

@@ -1,10 +1,10 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-  <name>ros2_py_template</name>
+  <name>wei_pw9_feleves</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="todo@todo.com">he</maintainer>
+  <description>ROS 2 based diesel vehicle diagnostic simulator that generates sensor telemetry, evaluates engine states, and visualizes status using color-coded 3D markers in RViz2.</description>
+  <maintainer email="weiszmartin04@gmail.com">Weisz Martin</maintainer>
   <license>GNU General Public License v3.0</license>
 
   <test_depend>ament_copyright</test_depend>
