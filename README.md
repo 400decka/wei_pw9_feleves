@@ -11,3 +11,23 @@ It is assumed that the workspace is `~/ros2_ws/`.
 ```bash
 cd ~/ros2_ws/src
 git clone [https://github.com/400decka/wei_pw9_feleves.git](https://github.com/400decka/wei_pw9_feleves.git)
+```
+
+### Build ROS 2 package
+```bash
+cd ~/ros2_ws
+colcon build --packages-select wei_pw9_feleves --symlink-install
+```
+
+<details>
+<summary>Don't forget to source before ROS commands.</summary>
+
+```bash
+source ~/ros2_ws/install/setup.bash
+```
+</details>
+
+### Launch simulation
+```bash
+ros2 launch wei_pw9_feleves diesel_diag.launch.py
+```
