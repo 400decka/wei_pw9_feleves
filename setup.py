@@ -23,7 +23,7 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            # 'control_vehicle = wei_pw9_feleves.control_vehicle:main',
+            'vehicle_sensor_sim = wei_pw9_feleves.vehicle_sensor_sim:main',
         ],
     },
 )
