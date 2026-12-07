@@ -24,6 +24,7 @@ setup(
     entry_points={
         'console_scripts': [
             'vehicle_sensor_sim = wei_pw9_feleves.vehicle_sensor_sim:main',
+            'diagnostic_evaluator = wei_pw9_feleves.diagnostic_evaluator:main',
         ],
     },
 )
