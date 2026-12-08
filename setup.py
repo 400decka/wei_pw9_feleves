@@ -12,7 +12,8 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
-        (os.path.join('share', package_name), glob('launch/*launch.[pxy][yma]*')), 
+        (os.path.join('share', package_name), glob('launch/*launch.[pxy][yma]*')),
+        (os.path.join('share', package_name, 'rviz'), glob('rviz/*.rviz')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -25,6 +26,7 @@ setup(
         'console_scripts': [
             'vehicle_sensor_sim = wei_pw9_feleves.vehicle_sensor_sim:main',
             'diagnostic_evaluator = wei_pw9_feleves.diagnostic_evaluator:main',
+            'rviz_marker_visualizer = wei_pw9_feleves.rviz_marker_visualizer:main',
         ],
     },
 )
